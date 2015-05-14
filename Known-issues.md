@@ -1,2 +1,3 @@
 - NPAPI plugin is not whitelisted and user have to enable it, requests are made to developer.apple.com #600924633 and bugreporter.apple.com #15480407 (IB-2831)
 - PIN entry entry focus is not in PIN dialog when use clicks with mouse after signing is initiated on service page but before PIN dialog appears, workaround is to click on PIN dialog window (IB-2109)
+- with CNG/CAPI interface language selection from https://github.com/open-eid/hwcrypto.js does not affect language on those interface PIN dialogs, instead is language what is defined in crypto service provider (IB-2532)
