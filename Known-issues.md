@@ -1,1 +1,2 @@
 - NPAPI plugin is not whitelisted and user have to enable it, requests are made to developer.apple.com #600924633 and bugreporter.apple.com #15480407 (IB-2831)
+- PIN entry entry focus is not in PIN dialog when use clicks with mouse after signing is initiated on service page but before PIN dialog appears, workaround is to click on PIN dialog window (IB-2109)
