@@ -1,0 +1,1 @@
+- NPAPI plugin is not whitelisted and user have to enable it, requests are made to developer.apple.com #600924633 and bugreporter.apple.com #15480407 (IB-2831)
