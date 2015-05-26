@@ -2,7 +2,7 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ## Tested tokens on IE plugin
 - Estonian ID Card (works)
-- Finnish ID Card (doesn't work in the latest beta release)
+- Finnish ID Card (works)
 - Latvian ID Card (doesn't work in the latest beta release)
 - Lithuanian ID Card (works)
 - Aladdin eToken (works)
@@ -38,6 +38,18 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ##### Limitations
 - Lithuanian first generation cards support only SHA1
+
+## Latvia
+- Install Latvian eID middleware (https://www.eparaksts.lv/en/eid-card/downloads/eid-card-middleware)
+- Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Try signing. Everything should work
+    - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+
+## Finland
+- Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
+- Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Try signing. Everything should work
+    - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
 ## Aladdin USB eToken
 - Install SafeNet Authentication Client Software
