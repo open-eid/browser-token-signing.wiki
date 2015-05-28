@@ -3,7 +3,7 @@ This section focuses mostly on Windows as the most popular operating system.
 ## Tested tokens on IE plugin
 - Estonian ID Card (works)
 - Finnish ID Card (works)
-- Latvian ID Card (doesn't work in the latest beta release)
+- Latvian ID Card (works)
 - Lithuanian ID Card (works)
 - Aladdin eToken (works)
 
