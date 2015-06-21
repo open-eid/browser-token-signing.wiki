@@ -37,6 +37,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - You should see the following message: "A new smart card has been detected. Certificates from the card have been registered to Windows Certificate Store"
 
 ##### Limitations
+- Does not support SHA224
 - Lithuanian first generation cards support only SHA1
 
 ## Latvia
@@ -44,6 +45,11 @@ This section focuses mostly on Windows as the most popular operating system.
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+
+##### Limitations
+- Does not support SHA224
+- Does not support SHA384
+- Does not support SHA512
 
 ## Finland
 - Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
