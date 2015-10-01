@@ -21,8 +21,10 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ## Estonia
 - Install Estonian ID-Card software (https://installer.id.ee).
-- Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
-- Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
+  - Browser plugins are included in the installer
+  - If you wish to to use one of the latest beta releases of browser plugins then additionally:
+    - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+    - Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Everything should work out of the box.
 
 ##### Limitations
