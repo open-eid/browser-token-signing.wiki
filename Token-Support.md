@@ -5,7 +5,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - Finnish ID Card (works)
 - Latvian ID Card (works)
 - Lithuanian ID Card (works)
-- Aladdin eToken (works)
+- Aladdin eToken (works on IE)
 
 ## General installation instructions
 - Install your country specific eID driver software.
