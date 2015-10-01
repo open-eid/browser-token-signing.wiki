@@ -1,6 +1,6 @@
 This section focuses mostly on Windows as the most popular operating system.
 
-## Tested tokens on IE plugin && Firefox Token Signing Plugin
+## Tested tokens on IE plugin & Firefox Token Signing Plugin
 - Estonian ID Card (works)
 - Finnish ID Card (works)
 - Latvian ID Card (works)
