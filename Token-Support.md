@@ -1,6 +1,6 @@
 This section focuses mostly on Windows as the most popular operating system.
 
-## Tested tokens on IE plugin
+## Tested tokens on IE plugin && Firefox Token Signing Plugin
 - Estonian ID Card (works)
 - Finnish ID Card (works)
 - Latvian ID Card (works)
@@ -9,15 +9,20 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ## General installation instructions
 - Install your country specific eID driver software.
-- Install IE Token Signing BHO plugin for giving eSignatures in Internet Explorer.
-  - You can find the latest version at https://github.com/open-eid/browser-token-signing/releases
-- Restart Internet Explorer
+- Install plugin(s) for the browser(s) you wish to use for giving eSignatures.
+  - Install IE Token Signing BHO plugin for giving eSignatures in Internet Explorer.
+    - You can find the latest version at https://github.com/open-eid/browser-token-signing/releases
+  - Restart Internet Explorer
+  - Install Firefox Token Signing Plugin for giving eSignatures in Mozilla Firefox
+    - You can find the latest version at https://github.com/open-eid/browser-token-signing/releases
+  - Restart Mozilla Firefox
 - Insert smart card to the reader
 - Try testing at https://open-eid.github.io/hwcrypto.js/sign.html
 
 ## Estonia
 - Install Estonian ID-Card software (https://installer.id.ee).
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Everything should work out of the box.
 
 ##### Limitations
@@ -25,8 +30,9 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ## Lithuania
 - Install CryptoTech Software (http://www.nsc.vrm.lt/downloads.htm)
-  - Lithuanian old pre 2012 card with works with Gemalto Classic Client 4.4.06
+  - Lithuanian old pre 2012 card works with Gemalto Classic Client (http://www.nsc.vrm.lt/downloads.htm)
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Try signing. Everything should work out of the box.
 
 ##### If signing fails, then make sure your certificates have been loaded to the Windows Certificate Store
@@ -39,10 +45,13 @@ This section focuses mostly on Windows as the most popular operating system.
 ##### Limitations
 - Does not support SHA224
 - Lithuanian first generation cards support only SHA1
+- IE Token Signing BHO plugin only supports Lithuanian first generation cards when Protected Mode is turned off or when IE is run as administrator
+  - Go to Internet Options -> Security & untick "Enable Protected Mode"
 
 ## Latvia
 - Install Latvian eID middleware (https://www.eparaksts.lv/en/eid-card/downloads/eid-card-middleware)
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
@@ -54,6 +63,7 @@ This section focuses mostly on Windows as the most popular operating system.
 ## Finland
 - Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
+- Install Firefox Token Signing Plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
@@ -61,3 +71,6 @@ This section focuses mostly on Windows as the most popular operating system.
 - Install SafeNet Authentication Client Software
 - Install IE Token Signing BHO plugin (https://github.com/open-eid/browser-token-signing/releases)
 - Try signing. Everything should work
+
+##### Limitations
+- Not tested with Firefox Token Signing Plugin
