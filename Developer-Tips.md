@@ -4,6 +4,7 @@ This page offers some tips for those who plan to develop, test or debug the plug
 Want to see what's going on under the hood? Plugins start logging to `esteid.log` file if the file exists.
 * Windows
  * Create a new file at `%TEMP%\Low\esteid.log` (for example `C:\Users\rainer\AppData\Local\Temp\Low\esteid.log`)
+   * For IE the log file location depends on privileges that IE has when run. If you get nothing in the above location use: `%TEMP%\esteid.log` (for example `C:\Users\rainer\AppData\Local\Temp\esteid.log`)
  * Make sure the file has all the necessary read/write permissions
  * Open the file with your favorite text editor
 * Unix
