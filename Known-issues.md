@@ -2,3 +2,4 @@
 - PIN entry entry focus is not in PIN dialog when use clicks with mouse after signing is initiated on service page but before PIN dialog appears, workaround is to click on PIN dialog window (IB-2109)
 - with CNG/CAPI interface language selection from https://github.com/open-eid/hwcrypto.js does not affect language on those interface PIN dialogs, instead is language what is defined in crypto service provider (IB-2532)
 - When using ID-card and Digi-ID card that belong to the same person, one must consider that during browser authentication two identical certificate selection options will be displayed in the certificate selection dialogue (this is caused by the fact that the pkcs11 driver does not make a distinction between  ID- and Digi-ID card that belongs to the same person). One workaround is to distinguish those cards by the date they expire. (IB-2952)
+- SHA-384 is not supported by Firefox Token Signing plugin on OSX and Linux (IB-3954)
