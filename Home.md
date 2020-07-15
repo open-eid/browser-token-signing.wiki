@@ -5,6 +5,8 @@ Web site providers can use [hwcrypto.js](https://github.com/open-eid/hwcrypto.js
 
 These plugins can be used directly without hwcrypto.js framework to sign documents on a Web browser, but the framework provides a well formed interface for all the browsers.
 
+Official builds are provided through [installer.id.ee](https://installer.id.ee/)
+
 ## Features
 - RSA 1024/2048
 - SHA 1/224/256/384/512
