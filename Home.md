@@ -3,7 +3,7 @@ This plugin allows you to digitally sign documents on the web with your eID smar
 
 Web site providers can use [hwcrypto.js](https://github.com/open-eid/hwcrypto.js) JavaScript framework to allow users to sign documents electronically on their web sites. The framework works nicely with the NPAPI and BHO plugins so users could use their smart cards and other hardware tokens to give electronic signatures using Internet Explorer or Mozilla Firefox. 
 
-These plugins can be used directly without hwcrypto.js framework to sign documents on a Web browser, but the framework provides a well formed interface for all the browsers.
+These plugins can be used directly without the hwcrypto.js framework to sign documents on a Web browser, but the framework provides a well-formed interface for all the browsers.
 
 Official builds are provided through [installer.id.ee](https://installer.id.ee/)
 
